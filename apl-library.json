@@ -1,0 +1,20 @@
+{
+  "name": "courlan",
+  "package": "courlan",
+  "version": "1.0.0",
+  "title": "مكتبة courlan للغة APL",
+  "description": "مكتبة courlan للغة APL. كلمات عربية للغة APL تلف حزمة courlan.",
+  "entry": "courlan_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "courlan"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "courlan"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-courlan"
+}
